@@ -3,7 +3,7 @@ Huawei Certifications
 ## HCNA
 
 * H13-411 HCNA-Data Center
-* H12-211 HCNA-HNTD 
+* [H12-211 HCNA-HNTD](https://drive.google.com/open?id=19kXIrYUvgwKPqmYK54NTKQ6wZD9gCq2_)
 * H13-711 HCNA-Big Data
 * H41-311 HCVA-Public Safety
 * H12-411 HCNA-DCF
